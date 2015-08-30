@@ -43,14 +43,15 @@ ___Note that all these mnemonics are derived from [Cowgod's Chip-8 Technical Ref
 
 ## Syntax
 
-```
+``` asm
 ; Infinite loop
 JP 200
 ```
 
 Comments are one-liners starting with `;` character.
 
-```
+``` asm
+; One line per mnemonic
 LD I, sprite1
 DRW V0, V1, 2
 
