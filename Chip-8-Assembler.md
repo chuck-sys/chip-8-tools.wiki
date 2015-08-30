@@ -1,5 +1,3 @@
-## Chip-8 Assembler
-
 ### Mnemonics
 
 Here is a slightly large table of what works in the Chip-8 Assembler:
