@@ -39,7 +39,8 @@ BCD | Fx33 | `BCD V0` | Stores BCD representation of V[x] in memory location I, 
 PUSH | Fx55 | `PUSH Vf` | Pushes all registers from V[0] to V[x] inclusive to location I, I+1, ...
 POP | Fx65 | `POP Vf` | Pops all registers from V[0] to V[x] inclusive from location I, I+1, ...
 
-___Note that all these mnemonics are derived from [Cowgod's Chip-8 Technical Reference][c8ref]___
+___Note that all these mnemonics (except the last 4) are derived
+from [Cowgod's Chip-8 Technical Reference][c8ref]___
 
 ## Syntax
 
