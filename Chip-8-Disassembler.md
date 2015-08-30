@@ -1,5 +1,3 @@
-## Chip-8 Disassembler
-
 ### Introduction
 
 The Chip-8 Disassembler outputs mnemonics that are the slightly modified
