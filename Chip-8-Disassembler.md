@@ -27,8 +27,8 @@ With no options, the disassembler outputs the disassembled code into __stdout__
 in this format for easy reading:
 
 ```
-0200: JMP 0202
-0202: JMP 0200
+0200: JP 0202
+0202: JP 0200
 0204: 0000
 ```
 
