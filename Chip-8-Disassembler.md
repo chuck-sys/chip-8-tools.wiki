@@ -32,7 +32,7 @@ in this format for easy reading:
 0204: 0000
 ```
 
-As you can see, there is a 0x200 offset because of where the code is loaded in
+As you can see, there is a __0x200 offset__ because of where the code is loaded in
 memory (and also for easier and less-options debugging).
 
 To remove the padding, add option `-n`.
