@@ -1,4 +1,6 @@
-# Chip-8 Assembler Syntax
+## Chip-8 Assembler
+
+### Mnemonics
 
 Here is a slightly large table of what works in the Chip-8 Assembler:
 
@@ -42,7 +44,7 @@ POP | Fx65 | `POP Vf` | Pops all registers from V[0] to V[x] inclusive from loca
 ___Note that all these mnemonics (except the last 4) are derived
 from [Cowgod's Chip-8 Technical Reference][c8ref]___
 
-## Syntax
+### Syntax
 
 ``` asm
 ; Infinite loop
