@@ -15,12 +15,6 @@ Options
 
 ### Usage
 
-There are no options, just a filename.
-
-```
-./Chip8_Emulator <filename>
-```
-
 The Chip-8 hex keypad is mapped to the QWERTY keyboard like this:
 
 ```
