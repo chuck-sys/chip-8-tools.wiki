@@ -1,5 +1,4 @@
-Options
-=======
+### Options
 
     ./Chip8_Emulator [options] <chip8_bin>
 
