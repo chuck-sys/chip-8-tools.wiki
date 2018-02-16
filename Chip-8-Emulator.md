@@ -16,6 +16,12 @@ Options:
   --fps <fps>              Set frames per second
 ```
 
+```sh
+./Chip8_Emulator PONG
+./Chip8_Emulator -bg 3722304989 PONG    # Decimal for 0xDDDDDDDD
+./Chip8_Emulator -f 5 PONG
+```
+
 ### Usage
 
 #### The Chip-8 keypad
